@@ -40,6 +40,13 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col">
+        {/* Applies the stored theme before first paint so light-mode users
+            don't see a flash of the default dark theme on reload. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{var s=JSON.parse(localStorage.getItem("skillmaxer-state-v1"));if(s&&s.theme==="light"){var r=document.documentElement;r.classList.remove("dark");r.style.colorScheme="light";}}catch(e){}`,
+          }}
+        />
         <SkillMaxerProvider>
           {children}
           <Toaster />
