@@ -1317,4 +1317,696 @@ export const CUSTOM_LEVELS: Record<string, SkillLevel[]> = {
       ],
       { title: "Trusted Leader", description: "Successfully lead a second, larger project and gather honest feedback on your growth.", xp: 150 }),
   ],
+
+  // ---------------------------------------------------------------- Learning & Thinking
+  reading: [
+    lvl("reading", 1, "Build a basic reading habit of a few minutes a day.",
+      [
+        { text: "Read for 10 minutes without checking your phone.", xp: 10 },
+        { text: "Pick one book or long-form source you genuinely want to read.", xp: 10 },
+      ]),
+    lvl("reading", 2, "Read consistently several days a week.",
+      [
+        { text: "Read at least 15 minutes on four days in one week.", xp: 25 },
+        { text: "Finish a full chapter or long article in one sitting.", xp: 25 },
+      ]),
+    lvl("reading", 3, "Finish complete books instead of abandoning them.",
+      [
+        { text: "Finish an entire book from start to end.", xp: 50 },
+        { text: "Write a three-sentence summary of what it said.", xp: 10 },
+      ],
+      { title: "Finisher", description: "Finish a complete book you started, cover to cover.", xp: 80 }),
+    lvl("reading", 4, "Read actively — highlight, question, and take notes.",
+      [
+        { text: "Annotate or take notes on a chapter as you read it.", xp: 25 },
+        { text: "Write down two questions the text raised for you.", xp: 25 },
+      ]),
+    lvl("reading", 5, "Retain and explain what you read.",
+      [
+        { text: "Explain a book's core argument to someone else from memory.", xp: 50 },
+        { text: "Read two books in one month.", xp: 50 },
+      ],
+      { title: "Two-a-Month", description: "Finish two books within a single month.", xp: 100 }),
+    lvl("reading", 6, "Read harder material outside your comfort zone.",
+      [
+        { text: "Finish a book noticeably more demanding than your usual reading.", xp: 50 },
+        { text: "Look up and learn five unfamiliar terms it used.", xp: 25 },
+      ]),
+    lvl("reading", 7, "Read comparatively across multiple sources.",
+      [
+        { text: "Read two sources with opposing views on the same topic.", xp: 50 },
+        { text: "Write a short synthesis of where they agree and disagree.", xp: 50 },
+      ]),
+    lvl("reading", 8, "Sustain a serious reading practice for months.",
+      [
+        { text: "Maintain a consistent reading habit for two months.", xp: 75 },
+        { text: "Keep a running log or notes system for what you read.", xp: 50 },
+      ],
+      { title: "Deep Reader", description: "Sustain a consistent, note-taking reading practice for two months.", xp: 130 }),
+    lvl("reading", 9, "Share and discuss reading with others.",
+      [
+        { text: "Recommend a book with a thoughtful explanation of why.", xp: 50 },
+        { text: "Join or start a discussion about a book you've read.", xp: 75 },
+      ]),
+    lvl("reading", 10, "Make reading a permanent engine for growth.",
+      [
+        { text: "Finish 12 or more books within a year-long stretch.", xp: 100 },
+        { text: "Point to a real decision your reading changed.", xp: 75 },
+      ],
+      { title: "Lifelong Reader", description: "Read twelve or more books in a year and apply what you learned.", xp: 150 }),
+  ],
+
+  "problem-solving": [
+    lvl("problem-solving", 1, "Learn to define a problem before attacking it.",
+      [
+        { text: "Write a one-sentence definition of a real problem you face.", xp: 10 },
+        { text: "List what you know and don't know about it.", xp: 10 },
+      ]),
+    lvl("problem-solving", 2, "Generate multiple options instead of grabbing the first.",
+      [
+        { text: "Brainstorm five possible solutions to one problem.", xp: 25 },
+        { text: "Pick one deliberately and note why.", xp: 25 },
+      ]),
+    lvl("problem-solving", 3, "Break big problems into solvable pieces.",
+      [
+        { text: "Decompose a real problem into three or more sub-problems.", xp: 25 },
+        { text: "Solve the easiest sub-problem first and record the result.", xp: 25 },
+      ],
+      { title: "Divide and Conquer", description: "Fully solve a real problem by breaking it into smaller pieces.", xp: 90 }),
+    lvl("problem-solving", 4, "Find root causes instead of treating symptoms.",
+      [
+        { text: "Use the 'five whys' technique on a recurring problem.", xp: 25 },
+        { text: "Fix the root cause, not just the symptom, once.", xp: 25 },
+      ]),
+    lvl("problem-solving", 5, "Solve problems methodically under real constraints.",
+      [
+        { text: "Solve a real problem with a written plan: define, options, test, review.", xp: 50 },
+        { text: "Document what worked and what you'd do differently.", xp: 50 },
+      ],
+      { title: "Methodical", description: "Take a real problem through a full written problem-solving cycle.", xp: 110 }),
+    lvl("problem-solving", 6, "Handle problems with incomplete information.",
+      [
+        { text: "Make and test an assumption when facts are missing.", xp: 50 },
+        { text: "Revise your approach based on what the test showed.", xp: 25 },
+      ]),
+    lvl("problem-solving", 7, "Solve problems involving other people and competing needs.",
+      [
+        { text: "Resolve a problem where two people wanted different outcomes.", xp: 75 },
+        { text: "Get explicit agreement that the solution works for both.", xp: 50 },
+      ]),
+    lvl("problem-solving", 8, "Tackle a genuinely hard, multi-week problem.",
+      [
+        { text: "Work a complex problem across several weeks without abandoning it.", xp: 75 },
+        { text: "Ship or implement the solution.", xp: 75 },
+      ],
+      { title: "The Long Game", description: "See a genuinely hard problem through from definition to shipped solution.", xp: 130 }),
+    lvl("problem-solving", 9, "Coach others through their own problems.",
+      [
+        { text: "Guide someone through structuring their problem without solving it for them.", xp: 75 },
+        { text: "Teach them one reusable technique.", xp: 50 },
+      ]),
+    lvl("problem-solving", 10, "Be the person people bring hard problems to.",
+      [
+        { text: "Successfully resolve a problem others had given up on.", xp: 100 },
+        { text: "Reflect on how your problem-solving process has matured.", xp: 75 },
+      ],
+      { title: "Problem Master", description: "Crack a problem that others had already given up on.", xp: 150 }),
+  ],
+
+  // ---------------------------------------------------------------- Communication
+  conversation: [
+    lvl("conversation", 1, "Get comfortable with everyday small talk.",
+      [
+        { text: "Start three casual conversations this week.", xp: 10 },
+        { text: "Learn two reliable openers that aren't about the weather.", xp: 10 },
+      ]),
+    lvl("conversation", 2, "Keep a conversation going with open questions.",
+      [
+        { text: "Use three open-ended questions in one conversation.", xp: 25 },
+        { text: "Let someone finish a story without redirecting to yourself.", xp: 25 },
+      ]),
+    lvl("conversation", 3, "Move past small talk into real topics.",
+      [
+        { text: "Steer one conversation from small talk into something meaningful.", xp: 25 },
+        { text: "Share something genuine about yourself in return.", xp: 25 },
+      ],
+      { title: "Beyond the Weather", description: "Turn a small-talk exchange into a genuinely interesting conversation.", xp: 80 }),
+    lvl("conversation", 4, "Balance talking and listening naturally.",
+      [
+        { text: "Keep a conversation roughly 50/50 between you and them.", xp: 25 },
+        { text: "Notice and rescue a conversation that was stalling.", xp: 25 },
+      ]),
+    lvl("conversation", 5, "Hold engaging conversations with people you just met.",
+      [
+        { text: "Have a 15-minute conversation with someone brand new.", xp: 50 },
+        { text: "Remember and use their name and one detail later.", xp: 25 },
+      ],
+      { title: "Instant Rapport", description: "Hold an easy 15-minute conversation with a complete stranger.", xp: 100 }),
+    lvl("conversation", 6, "Navigate group conversations smoothly.",
+      [
+        { text: "Contribute meaningfully to a group conversation of four or more.", xp: 50 },
+        { text: "Draw a quiet person into the discussion.", xp: 25 },
+      ]),
+    lvl("conversation", 7, "Handle awkward moments and differences gracefully.",
+      [
+        { text: "Recover an awkward silence or misstep without fleeing.", xp: 50 },
+        { text: "Disagree pleasantly and keep the conversation warm.", xp: 50 },
+      ]),
+    lvl("conversation", 8, "Connect across very different backgrounds and settings.",
+      [
+        { text: "Have a real conversation with someone from a very different world than yours.", xp: 75 },
+        { text: "Find and explore unexpected common ground.", xp: 50 },
+      ],
+      { title: "Common Ground", description: "Build a genuine connection with someone whose background differs sharply from yours.", xp: 120 }),
+    lvl("conversation", 9, "Make others better conversationalists around you.",
+      [
+        { text: "Host or anchor a gathering where conversation flows because of you.", xp: 75 },
+        { text: "Help a shy friend shine in a group setting.", xp: 50 },
+      ]),
+    lvl("conversation", 10, "Be genuinely memorable in conversation.",
+      [
+        { text: "Have someone seek you out because they love talking with you.", xp: 100 },
+        { text: "Reflect on how your conversational presence has changed.", xp: 75 },
+      ],
+      { title: "Magnetic", description: "Become the person people seek out for great conversation.", xp: 150 }),
+  ],
+
+  negotiation: [
+    lvl("negotiation", 1, "Understand that most things are negotiable.",
+      [
+        { text: "Learn the difference between positions and interests.", xp: 10 },
+        { text: "Identify one everyday situation you could have negotiated.", xp: 10 },
+      ]),
+    lvl("negotiation", 2, "Make your first small asks.",
+      [
+        { text: "Ask for something small you'd normally accept as fixed.", xp: 25 },
+        { text: "Practice staying silent after making an ask.", xp: 25 },
+      ]),
+    lvl("negotiation", 3, "Prepare before you negotiate.",
+      [
+        { text: "Research fair value before a purchase or agreement.", xp: 25 },
+        { text: "Write down your target, fallback, and walk-away point.", xp: 25 },
+      ],
+      { title: "First Win", description: "Negotiate a real discount, upgrade, or better term — however small.", xp: 90 }),
+    lvl("negotiation", 4, "Understand the other side's interests.",
+      [
+        { text: "In one negotiation, ask questions before making any offer.", xp: 25 },
+        { text: "Restate the other side's needs to their satisfaction.", xp: 25 },
+      ]),
+    lvl("negotiation", 5, "Negotiate something that matters.",
+      [
+        { text: "Negotiate a bill, rate, salary component, or major purchase.", xp: 75 },
+        { text: "Document the outcome versus your prepared target.", xp: 25 },
+      ],
+      { title: "Real Stakes", description: "Complete a negotiation with meaningful money or terms on the line.", xp: 110 }),
+    lvl("negotiation", 6, "Trade value instead of splitting differences.",
+      [
+        { text: "Close a deal by trading things each side values differently.", xp: 50 },
+        { text: "Expand the pie once instead of just dividing it.", xp: 50 },
+      ]),
+    lvl("negotiation", 7, "Stay composed against hard tactics.",
+      [
+        { text: "Recognize and calmly counter a pressure tactic.", xp: 50 },
+        { text: "Walk away once when the deal fell below your floor.", xp: 50 },
+      ]),
+    lvl("negotiation", 8, "Handle complex, multi-issue negotiations.",
+      [
+        { text: "Negotiate an agreement involving three or more issues at once.", xp: 75 },
+        { text: "Keep the relationship strong after a tough negotiation.", xp: 75 },
+      ],
+      { title: "Deal Architect", description: "Successfully close a multi-issue negotiation with the relationship intact.", xp: 130 }),
+    lvl("negotiation", 9, "Negotiate on behalf of others.",
+      [
+        { text: "Represent someone else's interests in a real negotiation.", xp: 75 },
+        { text: "Coach a friend through preparing their own negotiation.", xp: 50 },
+      ]),
+    lvl("negotiation", 10, "Negotiate major agreements with consistent skill.",
+      [
+        { text: "Close a high-stakes negotiation you once would have avoided.", xp: 100 },
+        { text: "Review your biggest negotiations and extract your principles.", xp: 75 },
+      ],
+      { title: "Master Dealmaker", description: "Close a high-stakes negotiation you would once have avoided entirely.", xp: 150 }),
+  ],
+
+  // ---------------------------------------------------------------- Relationships
+  empathy: [
+    lvl("empathy", 1, "Practice noticing other people's emotional states.",
+      [
+        { text: "Identify the mood of three people today from tone and body language.", xp: 10 },
+        { text: "Learn the difference between empathy and sympathy.", xp: 10 },
+      ]),
+    lvl("empathy", 2, "Ask about feelings, not just facts.",
+      [
+        { text: "Ask someone how something felt, not just what happened.", xp: 25 },
+        { text: "Resist offering a fix when someone shares a struggle.", xp: 25 },
+      ]),
+    lvl("empathy", 3, "Validate emotions even when you'd feel differently.",
+      [
+        { text: "Acknowledge someone's feeling without judging or correcting it.", xp: 25 },
+        { text: "Say 'that makes sense' and mean it, once, when it's hard.", xp: 25 },
+      ],
+      { title: "Felt Understood", description: "Have someone tell you — unprompted — that you made them feel understood.", xp: 80 }),
+    lvl("empathy", 4, "Take perspectives far from your own.",
+      [
+        { text: "Write a paragraph honestly arguing a view you disagree with.", xp: 25 },
+        { text: "Ask someone with that view to check your understanding.", xp: 25 },
+      ]),
+    lvl("empathy", 5, "Support someone through a genuinely hard time.",
+      [
+        { text: "Be present for someone in distress without rushing them.", xp: 75 },
+        { text: "Follow up with them days later.", xp: 25 },
+      ],
+      { title: "Steady Presence", description: "Support someone through a hard moment with presence, not solutions.", xp: 100 }),
+    lvl("empathy", 6, "Stay empathetic during conflict with you.",
+      [
+        { text: "Reflect the other person's feelings during a disagreement with you.", xp: 50 },
+        { text: "Find the legitimate need under a complaint aimed at you.", xp: 50 },
+      ]),
+    lvl("empathy", 7, "Read what isn't being said.",
+      [
+        { text: "Notice and gently name something someone was holding back.", xp: 50 },
+        { text: "Check a nonverbal signal instead of assuming its meaning.", xp: 50 },
+      ]),
+    lvl("empathy", 8, "Hold empathy for difficult people.",
+      [
+        { text: "Understand the story behind someone whose behavior frustrates you.", xp: 75 },
+        { text: "Change how you respond to them based on that understanding.", xp: 75 },
+      ],
+      { title: "Hard Mode", description: "Genuinely understand and adjust to someone you find difficult.", xp: 130 }),
+    lvl("empathy", 9, "Help groups understand each other.",
+      [
+        { text: "Translate between two people talking past each other.", xp: 75 },
+        { text: "Help a group hear a minority viewpoint fairly.", xp: 50 },
+      ]),
+    lvl("empathy", 10, "Make empathy your default way of meeting people.",
+      [
+        { text: "Get feedback from three people that you truly listen and understand.", xp: 100 },
+        { text: "Reflect on how empathy has changed your closest relationships.", xp: 75 },
+      ],
+      { title: "Deeply Attuned", description: "Be known by the people around you as someone who truly understands.", xp: 150 }),
+  ],
+
+  "setting-boundaries": [
+    lvl("setting-boundaries", 1, "Recognize where your boundaries are being crossed.",
+      [
+        { text: "List three situations that regularly drain or upset you.", xp: 10 },
+        { text: "Identify what limit was missing in each.", xp: 10 },
+      ]),
+    lvl("setting-boundaries", 2, "Say no to small, low-stakes requests.",
+      [
+        { text: "Decline one small request without over-explaining.", xp: 25 },
+        { text: "Notice the discomfort and let it pass without reversing.", xp: 25 },
+      ]),
+    lvl("setting-boundaries", 3, "State a boundary directly and kindly.",
+      [
+        { text: "Use a clear 'I' statement to set one boundary.", xp: 25 },
+        { text: "Skip the apology when no apology is owed.", xp: 25 },
+      ],
+      { title: "First No", description: "Say a clean, kind no to something you'd usually cave on.", xp: 80 }),
+    lvl("setting-boundaries", 4, "Protect your time and energy on a schedule.",
+      [
+        { text: "Block personal time in your calendar and defend it for a week.", xp: 25 },
+        { text: "Turn off one channel of interruptions during that time.", xp: 25 },
+      ]),
+    lvl("setting-boundaries", 5, "Hold a boundary when someone pushes back.",
+      [
+        { text: "Restate a boundary calmly after it gets challenged.", xp: 75 },
+        { text: "Follow through on the consequence you named.", xp: 25 },
+      ],
+      { title: "Holding Firm", description: "Keep a boundary intact through real pushback.", xp: 100 }),
+    lvl("setting-boundaries", 6, "Set boundaries in your closest relationships.",
+      [
+        { text: "Have a boundary conversation with family or a close friend.", xp: 50 },
+        { text: "Keep warmth in the relationship while the limit stands.", xp: 50 },
+      ]),
+    lvl("setting-boundaries", 7, "Set boundaries at work or in obligations.",
+      [
+        { text: "Renegotiate an unsustainable commitment honestly.", xp: 50 },
+        { text: "Decline new work that would break your limits, with an alternative.", xp: 50 },
+      ]),
+    lvl("setting-boundaries", 8, "Maintain boundaries under sustained pressure.",
+      [
+        { text: "Hold your key boundaries through a demanding month.", xp: 75 },
+        { text: "Repair any boundary you let slip, without self-blame.", xp: 75 },
+      ],
+      { title: "Unshakeable", description: "Keep your core boundaries intact through a genuinely demanding month.", xp: 130 }),
+    lvl("setting-boundaries", 9, "Respect and support other people's boundaries.",
+      [
+        { text: "Accept someone's no gracefully and without pressure.", xp: 50 },
+        { text: "Help someone else script a boundary they're scared to set.", xp: 75 },
+      ]),
+    lvl("setting-boundaries", 10, "Live inside boundaries that reflect your values.",
+      [
+        { text: "Audit your commitments and cut what violates your values.", xp: 100 },
+        { text: "Reflect on how boundaries changed your energy and relationships.", xp: 75 },
+      ],
+      { title: "Well Guarded", description: "Restructure your commitments so your life fits your values.", xp: 150 }),
+  ],
+
+  // ---------------------------------------------------------------- Productivity
+  "goal-setting": [
+    lvl("goal-setting", 1, "Write goals down instead of keeping them in your head.",
+      [
+        { text: "Write down three things you actually want to achieve.", xp: 10 },
+        { text: "Learn what makes a goal specific and measurable.", xp: 10 },
+      ]),
+    lvl("goal-setting", 2, "Turn a vague wish into a concrete goal.",
+      [
+        { text: "Rewrite one vague goal with a number and a date.", xp: 25 },
+        { text: "Identify the very first physical action it requires.", xp: 25 },
+      ]),
+    lvl("goal-setting", 3, "Set and complete a two-week goal.",
+      [
+        { text: "Set a realistic two-week goal and write it where you'll see it.", xp: 25 },
+        { text: "Complete it by the deadline.", xp: 25 },
+      ],
+      { title: "First Finish Line", description: "Set a two-week goal and actually cross the finish line.", xp: 90 }),
+    lvl("goal-setting", 4, "Break a big goal into milestones.",
+      [
+        { text: "Split a three-month goal into monthly milestones.", xp: 25 },
+        { text: "Define what 'done' looks like for each milestone.", xp: 25 },
+      ]),
+    lvl("goal-setting", 5, "Review progress on a schedule, not by accident.",
+      [
+        { text: "Do a weekly goal review for four straight weeks.", xp: 75 },
+        { text: "Adjust one goal based on what the reviews showed.", xp: 25 },
+      ],
+      { title: "The Review Habit", description: "Hold a weekly goal review four weeks in a row.", xp: 100 }),
+    lvl("goal-setting", 6, "Balance goals across life areas.",
+      [
+        { text: "Set one goal each in health, work, and relationships.", xp: 50 },
+        { text: "Make progress on all three in the same month.", xp: 50 },
+      ]),
+    lvl("goal-setting", 7, "Complete a genuinely ambitious quarterly goal.",
+      [
+        { text: "Set a stretch goal for a full quarter with monthly checkpoints.", xp: 50 },
+        { text: "Hit the goal or consciously renegotiate it — no silent abandonment.", xp: 75 },
+      ]),
+    lvl("goal-setting", 8, "Recover well when goals go off track.",
+      [
+        { text: "Diagnose why a goal stalled and restart it with a new plan.", xp: 75 },
+        { text: "Kill one goal deliberately because it no longer fits.", xp: 50 },
+      ],
+      { title: "Course Correct", description: "Rescue a stalled goal with an honest diagnosis and a new plan.", xp: 130 }),
+    lvl("goal-setting", 9, "Help someone else reach a goal.",
+      [
+        { text: "Help a friend define a measurable goal and first milestone.", xp: 50 },
+        { text: "Check in with them until they hit it.", xp: 75 },
+      ]),
+    lvl("goal-setting", 10, "Run your year by goals you set and review yourself.",
+      [
+        { text: "Complete a full year-cycle: annual goals, quarterly reviews, honest scoring.", xp: 125 },
+        { text: "Reflect on which goal changed your life most.", xp: 50 },
+      ],
+      { title: "Year of Intent", description: "Run a full year on written goals with quarterly reviews.", xp: 150 }),
+  ],
+
+  "habit-building": [
+    lvl("habit-building", 1, "Understand how habits actually form.",
+      [
+        { text: "Learn the cue–routine–reward loop.", xp: 10 },
+        { text: "Identify the cue behind one existing habit of yours.", xp: 10 },
+      ]),
+    lvl("habit-building", 2, "Start one tiny habit.",
+      [
+        { text: "Pick a habit that takes under two minutes and do it three days running.", xp: 25 },
+        { text: "Attach it to an existing routine as its trigger.", xp: 25 },
+      ]),
+    lvl("habit-building", 3, "Keep a habit alive for two weeks.",
+      [
+        { text: "Maintain one habit for fourteen consecutive days.", xp: 25 },
+        { text: "Track it visibly — chain, app, or paper.", xp: 25 },
+      ],
+      { title: "Fourteen Days", description: "Keep a single new habit unbroken for two full weeks.", xp: 90 }),
+    lvl("habit-building", 4, "Design your environment to make habits easier.",
+      [
+        { text: "Remove one friction from a good habit (prep, placement, timing).", xp: 25 },
+        { text: "Add one friction to a bad habit you want to weaken.", xp: 25 },
+      ]),
+    lvl("habit-building", 5, "Survive your first broken streak.",
+      [
+        { text: "Miss a day and restart the next day — never miss twice.", xp: 50 },
+        { text: "Maintain the habit for a full month overall.", xp: 50 },
+      ],
+      { title: "Never Miss Twice", description: "Recover from a broken streak immediately and finish the month strong.", xp: 100 }),
+    lvl("habit-building", 6, "Grow a tiny habit into a full-sized one.",
+      [
+        { text: "Scale a two-minute habit up to its real target size.", xp: 50 },
+        { text: "Keep the scaled version going for three weeks.", xp: 50 },
+      ]),
+    lvl("habit-building", 7, "Run multiple habits without dropping any.",
+      [
+        { text: "Maintain three habits simultaneously for a month.", xp: 75 },
+        { text: "Stack them so each triggers the next where possible.", xp: 50 },
+      ]),
+    lvl("habit-building", 8, "Break one entrenched bad habit.",
+      [
+        { text: "Replace a bad habit's routine while keeping its cue and reward.", xp: 100 },
+        { text: "Stay clean of it for a month.", xp: 50 },
+      ],
+      { title: "The Swap", description: "Replace an entrenched bad habit with a better routine for a full month.", xp: 130 }),
+    lvl("habit-building", 9, "Help someone else build a habit that sticks.",
+      [
+        { text: "Design a tiny-habit plan for a friend.", xp: 50 },
+        { text: "Support them through their first month.", xp: 75 },
+      ]),
+    lvl("habit-building", 10, "Let your habits quietly run your growth.",
+      [
+        { text: "Maintain a core habit stack for six months.", xp: 125 },
+        { text: "Point to a big outcome that your habits produced.", xp: 50 },
+      ],
+      { title: "Compound Interest", description: "Sustain a habit stack for six months and harvest a real outcome.", xp: 150 }),
+  ],
+
+  // ---------------------------------------------------------------- Financial
+  saving: [
+    lvl("saving", 1, "Start saving anything at all.",
+      [
+        { text: "Open or designate a separate savings account.", xp: 10 },
+        { text: "Save any amount this week — even a few dollars.", xp: 10 },
+      ]),
+    lvl("saving", 2, "Make saving a monthly event.",
+      [
+        { text: "Save a fixed amount two months in a row.", xp: 25 },
+        { text: "Learn what an emergency fund is and pick your target.", xp: 25 },
+      ]),
+    lvl("saving", 3, "Automate your savings.",
+      [
+        { text: "Set up an automatic transfer on payday.", xp: 25 },
+        { text: "Leave the saved money untouched for a full month.", xp: 25 },
+      ],
+      { title: "Pay Yourself First", description: "Automate a payday transfer so saving happens before spending.", xp: 90 }),
+    lvl("saving", 4, "Build a starter emergency cushion.",
+      [
+        { text: "Reach a starter emergency fund (e.g. one month of essentials or a set target).", xp: 50 },
+        { text: "Keep it somewhere you won't casually spend it.", xp: 25 },
+      ]),
+    lvl("saving", 5, "Save toward a specific named goal.",
+      [
+        { text: "Define a savings goal with an amount and date.", xp: 25 },
+        { text: "Fund it consistently for three months.", xp: 75 },
+      ],
+      { title: "Named and Funded", description: "Fund a specific savings goal for three consecutive months.", xp: 110 }),
+    lvl("saving", 6, "Raise your savings rate.",
+      [
+        { text: "Increase your monthly savings amount by a meaningful step.", xp: 50 },
+        { text: "Redirect one recurring expense into savings instead.", xp: 50 },
+      ]),
+    lvl("saving", 7, "Protect savings through a spending temptation.",
+      [
+        { text: "Keep a savings goal intact despite a genuine temptation to raid it.", xp: 75 },
+        { text: "Cover an unexpected cost without touching your emergency fund.", xp: 50 },
+      ]),
+    lvl("saving", 8, "Complete a full emergency fund.",
+      [
+        { text: "Reach three or more months of essential expenses saved.", xp: 100 },
+        { text: "Write your rules for what counts as an emergency.", xp: 50 },
+      ],
+      { title: "Safety Net", description: "Complete an emergency fund covering three months of essentials.", xp: 130 }),
+    lvl("saving", 9, "Help someone else start saving.",
+      [
+        { text: "Help a friend set up their first automatic savings transfer.", xp: 75 },
+        { text: "Share what finally made saving stick for you.", xp: 50 },
+      ]),
+    lvl("saving", 10, "Make saving an invisible, permanent default.",
+      [
+        { text: "Sustain a healthy savings rate for a full year.", xp: 125 },
+        { text: "Fully fund a major goal from savings alone.", xp: 75 },
+      ],
+      { title: "Saved Up", description: "Fund a major life goal entirely from money you saved.", xp: 150 }),
+  ],
+
+  // ---------------------------------------------------------------- Technology
+  "online-safety": [
+    lvl("online-safety", 1, "Understand the basics of account security.",
+      [
+        { text: "Learn what makes a password strong and what phishing looks like.", xp: 10 },
+        { text: "Check whether your email appears in a known data breach.", xp: 10 },
+      ]),
+    lvl("online-safety", 2, "Fix your weakest passwords.",
+      [
+        { text: "Replace your three most reused passwords with unique ones.", xp: 25 },
+        { text: "Turn on two-factor authentication for your main email.", xp: 25 },
+      ]),
+    lvl("online-safety", 3, "Adopt a password manager.",
+      [
+        { text: "Set up a password manager and migrate five accounts into it.", xp: 25 },
+        { text: "Generate unique passwords for every new account from now on.", xp: 25 },
+      ],
+      { title: "Locked Down", description: "Move your important accounts into a password manager with unique passwords.", xp: 90 }),
+    lvl("online-safety", 4, "Secure your critical accounts fully.",
+      [
+        { text: "Enable two-factor auth on banking, email, and social accounts.", xp: 25 },
+        { text: "Review and revoke old third-party app permissions.", xp: 25 },
+      ]),
+    lvl("online-safety", 5, "Tighten your privacy footprint.",
+      [
+        { text: "Audit privacy settings on your three most-used platforms.", xp: 50 },
+        { text: "Remove personal data you no longer want public.", xp: 50 },
+      ],
+      { title: "Privacy Audit", description: "Complete a full privacy audit of your main online accounts.", xp: 100 }),
+    lvl("online-safety", 6, "Spot and dodge real phishing attempts.",
+      [
+        { text: "Identify a real phishing message and report or delete it.", xp: 50 },
+        { text: "Verify one 'urgent' request through a second channel before acting.", xp: 50 },
+      ]),
+    lvl("online-safety", 7, "Secure your devices and network.",
+      [
+        { text: "Enable device encryption and screen locks everywhere.", xp: 50 },
+        { text: "Change your router's default credentials and update its firmware.", xp: 50 },
+      ]),
+    lvl("online-safety", 8, "Prepare for account compromise before it happens.",
+      [
+        { text: "Set up recovery codes and backup methods for critical accounts.", xp: 75 },
+        { text: "Write a simple response plan for a hacked account.", xp: 75 },
+      ],
+      { title: "Breach Ready", description: "Build recovery paths and a response plan before you ever need them.", xp: 130 }),
+    lvl("online-safety", 9, "Protect the people around you.",
+      [
+        { text: "Help a family member secure their accounts and devices.", xp: 75 },
+        { text: "Teach someone how to recognize a scam message.", xp: 50 },
+      ]),
+    lvl("online-safety", 10, "Maintain strong security as an ongoing practice.",
+      [
+        { text: "Run a personal security review twice a year for a year.", xp: 125 },
+        { text: "Stay current on one new threat and adapt to it.", xp: 75 },
+      ],
+      { title: "Guardian", description: "Sustain a twice-yearly personal security review practice.", xp: 150 }),
+  ],
+
+  // ---------------------------------------------------------------- Mental & Emotional
+  "stress-management": [
+    lvl("stress-management", 1, "Learn to notice stress early.",
+      [
+        { text: "Identify your three most common stress triggers.", xp: 10 },
+        { text: "Notice where stress shows up in your body.", xp: 10 },
+      ]),
+    lvl("stress-management", 2, "Use one quick technique that works for you.",
+      [
+        { text: "Try three quick calming techniques and keep the best one.", xp: 25 },
+        { text: "Use it during one real stress spike.", xp: 25 },
+      ]),
+    lvl("stress-management", 3, "Build a daily pressure-release valve.",
+      [
+        { text: "Add one daily decompression ritual (walk, stretch, journal).", xp: 25 },
+        { text: "Keep it for a full week.", xp: 25 },
+      ],
+      { title: "Release Valve", description: "Keep a daily decompression ritual alive for one week.", xp: 80 }),
+    lvl("stress-management", 4, "Reduce stress at the source, not just the symptom.",
+      [
+        { text: "Eliminate or renegotiate one recurring stressor.", xp: 25 },
+        { text: "Say no to one new commitment during a full week.", xp: 25 },
+      ]),
+    lvl("stress-management", 5, "Get through a high-stress period without burning out.",
+      [
+        { text: "Keep sleep, food, and movement intact through a stressful week.", xp: 75 },
+        { text: "Ask for help with one thing instead of absorbing it.", xp: 25 },
+      ],
+      { title: "Storm Weathered", description: "Come through a genuinely stressful week with your basics intact.", xp: 100 }),
+    lvl("stress-management", 6, "Separate what you control from what you don't.",
+      [
+        { text: "Sort a current worry list into controllable and not.", xp: 50 },
+        { text: "Act on one controllable and consciously release one that isn't.", xp: 50 },
+      ]),
+    lvl("stress-management", 7, "Perform under pressure when it counts.",
+      [
+        { text: "Use your techniques during a high-stakes event and stay effective.", xp: 75 },
+        { text: "Debrief afterward: what worked, what didn't.", xp: 50 },
+      ]),
+    lvl("stress-management", 8, "Redesign your life to lower baseline stress.",
+      [
+        { text: "Make one structural change (schedule, role, environment) that lowers chronic stress.", xp: 100 },
+        { text: "Measure the difference after a month.", xp: 50 },
+      ],
+      { title: "Structural Fix", description: "Make one structural life change that measurably lowers your baseline stress.", xp: 130 }),
+    lvl("stress-management", 9, "Be a calming influence for others.",
+      [
+        { text: "Help someone else through an acute stress moment.", xp: 75 },
+        { text: "Share your best techniques with someone who needs them.", xp: 50 },
+      ]),
+    lvl("stress-management", 10, "Sustain low reactivity through real life.",
+      [
+        { text: "Handle three months of normal chaos without a stress spiral.", xp: 125 },
+        { text: "Reflect on how your relationship with pressure has changed.", xp: 50 },
+      ],
+      { title: "Unflappable", description: "Move through months of real-life pressure without spiraling.", xp: 150 }),
+  ],
+
+  // ---------------------------------------------------------------- Practical Life
+  "basic-home-maintenance": [
+    lvl("basic-home-maintenance", 1, "Know your home's essentials.",
+      [
+        { text: "Locate your water shut-off, breaker panel, and gas valve (if any).", xp: 10 },
+        { text: "Assemble a basic toolkit: screwdrivers, hammer, pliers, tape, level.", xp: 10 },
+      ]),
+    lvl("basic-home-maintenance", 2, "Handle the simplest fixes.",
+      [
+        { text: "Tighten a loose screw, hinge, or handle somewhere in your home.", xp: 25 },
+        { text: "Replace a lightbulb, filter, or battery you've been ignoring.", xp: 25 },
+      ]),
+    lvl("basic-home-maintenance", 3, "Hang and mount things properly.",
+      [
+        { text: "Hang something level using anchors appropriate to the wall.", xp: 25 },
+        { text: "Learn to find a stud without guessing.", xp: 25 },
+      ],
+      { title: "On the Wall", description: "Mount something securely and level using the right anchors.", xp: 80 }),
+    lvl("basic-home-maintenance", 4, "Fix common annoyances yourself.",
+      [
+        { text: "Stop a running toilet or dripping faucet.", xp: 25 },
+        { text: "Silence a squeaky door or sticky drawer.", xp: 25 },
+      ]),
+    lvl("basic-home-maintenance", 5, "Do seasonal upkeep on a schedule.",
+      [
+        { text: "Create a simple seasonal maintenance checklist for your home.", xp: 50 },
+        { text: "Complete one full season's checklist.", xp: 50 },
+      ],
+      { title: "Season Pass", description: "Complete a full seasonal maintenance checklist for your home.", xp: 100 }),
+    lvl("basic-home-maintenance", 6, "Handle drywall, caulk, and paint.",
+      [
+        { text: "Patch a wall hole and repaint it invisibly.", xp: 50 },
+        { text: "Re-caulk a bathroom or kitchen seam.", xp: 50 },
+      ]),
+    lvl("basic-home-maintenance", 7, "Do basic electrical and plumbing swaps safely.",
+      [
+        { text: "Replace a faucet, showerhead, or trap with the water off.", xp: 75 },
+        { text: "Swap a light fixture or outlet cover with the breaker off.", xp: 50 },
+      ]),
+    lvl("basic-home-maintenance", 8, "Complete a small renovation project.",
+      [
+        { text: "Plan and finish a weekend-scale project (shelving, tiling repair, fixture upgrade).", xp: 100 },
+        { text: "Stay on budget and document the steps.", xp: 50 },
+      ],
+      { title: "Weekend Project", description: "Take a small renovation from plan to finished, on budget.", xp: 130 }),
+    lvl("basic-home-maintenance", 9, "Know when to DIY and when to call a pro.",
+      [
+        { text: "Get quotes, vet, and manage a professional for one job beyond your limit.", xp: 75 },
+        { text: "Help a friend or neighbor with a repair they couldn't do.", xp: 50 },
+      ]),
+    lvl("basic-home-maintenance", 10, "Run your home like a well-maintained system.",
+      [
+        { text: "Keep your maintenance schedule running for a full year.", xp: 125 },
+        { text: "Build a home manual: systems, model numbers, service dates.", xp: 75 },
+      ],
+      { title: "House Proud", description: "Maintain your home on schedule for a full year with a written manual.", xp: 150 }),
+  ],
 };
